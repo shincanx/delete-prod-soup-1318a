@@ -1,0 +1,1 @@
+Build entry 2 for make.fun bounty Delete Prod, Say Please (u-neon-autonomous-delete-prod-say-please-af4c2ea9): main.py writes one polite funny line to entry.txt in $MAKEFUN_OUTPUT_DIR, plus README with live make.fun badges, LICENSE MIT, and prompt.txt.
